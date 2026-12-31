@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — SJ01_Hacker_An Nisaa</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.css" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+
+<body data-page="dashboard">
+  <div class="google-bar" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand-mark">
+        <i data-lucide="layout-dashboard" class="icon-18"></i>
+      </div>
+      <div>
+        <div class="brand-name">SJ01_Hacker_An Nisaa</div>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <a href="../index.html" class="btn btn-outline btn-compact">
+        <i data-lucide="user" class="icon-15"></i>
+        <span>Profil</span>
+      </a>
+      <button type="button" id="btnTheme" class="btn btn-outline btn-compact" aria-pressed="false"
+        title="Ubah mode tampilan">
+        <i data-lucide="moon" class="icon-15"></i>
+        <span data-theme-label>Gelap</span>
+      </button>
+      <div class="user-pill">
+        <div id="userAvatar" class="user-avatar">A</div>
+        <span id="userName">Pengguna</span>
+      </div>
+      <button type="button" id="logoutBtn" class="btn btn-danger-outline btn-logout">
+        <i data-lucide="log-out" class="icon-15"></i>
+        <span>Keluar</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+    <div class="page-header">
+      <div>
+        <h1 class="page-title">Halo, <span id="welcomeName">Pengguna</span></h1>
+        <p class="page-subtitle">Ringkasan aktivitas dan status sistem workspace kamu hari ini</p>
+      </div>
+      <div class="time-badge">
+        <i data-lucide="clock" class="icon-14 icon-blue"></i>
+        <span id="liveClock">--:--:--</span>
+      </div>
+    </div>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid" aria-label="Metrik Utama">
+      <article class="kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">Total Sesi</span>
+          <div class="kpi-icon blue"><i data-lucide="activity" class="icon-16"></i></div>
+        </div>
+        <div class="kpi-value">168</div>
+        <div class="kpi-meta">+12% dari minggu lalu</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">Status Keamanan</span>
+          <div class="kpi-icon green"><i data-lucide="shield-check" class="icon-16"></i></div>
+        </div>
+        <div class="kpi-value">Aman</div>
+        <div class="kpi-meta">Sesi LocalStorage terverifikasi</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">Tugas Aktif</span>
+          <div class="kpi-icon yellow"><i data-lucide="check-circle-2" class="icon-16"></i></div>
+        </div>
+        <div class="kpi-value">132</div>
+        <div class="kpi-meta">84% tingkat penyelesaian</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">Peringatan</span>
+          <div class="kpi-icon red"><i data-lucide="alert-circle" class="icon-16"></i></div>
+        </div>
+        <div class="kpi-value">0</div>
+        <div class="kpi-meta">Tidak ada anomali terdeteksi</div>
+      </article>
+    </section>
+
+    <!-- Chart & Quick Notes -->
+    <section class="content-grid">
+      <article class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Aktivitas Mingguan</h2>
+          <span class="panel-badge">Chart.js v4</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="activityChart"></canvas>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-header">
+          <h2 class="panel-title">Catatan Cepat</h2>
+          <span id="noteCount" class="panel-badge">0 item</span>
+        </div>
+
+        <form id="noteForm" class="task-form">
+          <input id="noteInput" type="text" class="form-input no-icon" placeholder="Tambah catatan baru..." required />
+          <button type="submit" class="btn btn-primary btn-add-note" aria-label="Tambah">
+            <i data-lucide="plus" class="icon-16"></i>
+          </button>
+        </form>
+
+        <ul id="noteList" class="task-list"></ul>
+      </article>
+    </section>
+  </main>
+
+  <!-- Plugin JS Modern -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+
+</html>

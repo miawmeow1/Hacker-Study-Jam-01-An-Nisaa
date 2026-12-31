@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>An Nisaa | Study Jam 1 GDGoC UNESA</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body data-page="profile">
+  <!-- Garis aksen 4 warna Google -->
+  <div class="google-bar" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Anti-Slop Taskbar: bersih, mudah dibaca, dan interaktif -->
+  <header class="taskbar" aria-label="Navigasi utama">
+    <div class="taskbar-inner">
+      <a href="#profil" class="taskbar-brand">
+        <span class="brand-mark">
+          <i data-lucide="code-2" class="icon-17"></i>
+        </span>
+        <span>SJ01 Hacker &middot; An Nisaa</span>
+      </a>
+
+      <nav class="taskbar-nav" aria-label="Menu halaman">
+        <a href="#profil" class="nav-link active">
+          <i data-lucide="user" class="icon-15"></i>
+          <span>Profil</span>
+        </a>
+        <a href="#target" class="nav-link">
+          <i data-lucide="target" class="icon-15"></i>
+          <span>Target Belajar</span>
+        </a>
+        <a href="#kontak" class="nav-link">
+          <i data-lucide="mail" class="icon-15"></i>
+          <span>Kontak</span>
+        </a>
+      </nav>
+
+      <div class="taskbar-actions">
+        <button type="button" id="btnTheme" class="btn btn-outline btn-compact" aria-pressed="false"
+          title="Ubah mode tampilan">
+          <i data-lucide="moon" class="icon-15"></i>
+          <span data-theme-label>Gelap</span>
+        </button>
+        <a href="pages/login.html" id="portalLink" class="btn btn-primary btn-compact">
+          <i data-lucide="log-in" class="icon-15"></i>
+          <span>Masuk</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="profile-shell">
+    <!-- Kartu Profil Utama (adaptasi Starter Kit Study Jam 1) -->
+    <section id="profil" class="profile-card" aria-labelledby="judul">
+      <img src="img/photo.jpg" alt="Foto profil An Nisaa" class="foto-profil" />
+
+      <div class="profile-info">
+        <span class="profile-eyebrow">
+          <i data-lucide="sparkles" class="icon-13"></i>
+          Study Jam 1 &middot; Web Development
+        </span>
+
+        <h1 id="judul">An Nisaa</h1>
+        <p class="peran">Member Web Development &middot; GDGoC UNESA 2026/2027</p>
+
+        <p class="deskripsi">
+          Halo! Saya An Nisaa, Member Web Development di GDGoC UNESA. Saya fokus membangun antarmuka web yang bersih,
+          terstruktur, dan responsif dengan mengandalkan HTML semantik, CSS modern, dan JavaScript murni.
+        </p>
+
+        <ul class="daftar-skill" aria-label="Minat dan keahlian">
+          <li>Fundamental HTML</li>
+          <li>Basic CSS Responsive</li>
+          <li>Junior JavaScript</li>
+          <li>Basic UI/UX Design</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+
+        <div class="aksi-group">
+          <button type="button" id="btnSapa" class="btn btn-sapa">
+            <i data-lucide="hand" class="icon-16"></i>
+            <span>Sapa Saya</span>
+          </button>
+          <button type="button" id="btnCopyEmail" class="btn btn-outline" data-email="anisarahman01767@gmail.com">
+            <i data-lucide="copy" class="icon-15"></i>
+            <span>Salin Email</span>
+          </button>
+        </div>
+
+        <div class="pesan-box" role="status" aria-live="polite">
+          <i data-lucide="info" class="icon-16 icon-shrink-0"></i>
+          <p id="pesan">Klik tombol "Sapa Saya" atau kartu target di bawah untuk melihat interaksi JavaScript.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Kotak Target Belajar Study Jam 1 (Interaktif) -->
+    <section id="target" aria-labelledby="targetHeading">
+      <div class="section-header">
+        <div>
+          <h2 id="targetHeading" class="section-title">Target Belajar Study Jam 1</h2>
+          <p class="section-subtitle">Klik kartu mana saja untuk menandai progres belajar (tersimpan otomatis di
+            browser).</p>
+        </div>
+        <span id="targetProgress" class="progress-pill">0 / 3 selesai</span>
+      </div>
+
+      <div class="target-grid">
+        <button type="button" class="target-card" data-target-id="t1" aria-pressed="false">
+          <div class="target-top">
+            <span class="target-num">TARGET 01</span>
+            <span class="target-status">Berjalan</span>
+          </div>
+          <h3 class="target-title">Struktur HTML</h3>
+          <p class="target-desc">Menguasai tag semantik seperti header, nav, main, section, dan footer agar halaman
+            mudah dibaca.</p>
+        </button>
+
+        <button type="button" class="target-card" data-target-id="t2" aria-pressed="false">
+          <div class="target-top">
+            <span class="target-num">TARGET 02</span>
+            <span class="target-status">Berjalan</span>
+          </div>
+          <h3 class="target-title">CSS Responsif</h3>
+          <p class="target-desc">Menerapkan Flexbox, Grid, media query, dan mode gelap kontras tinggi agar nyaman di HP
+            maupun laptop.</p>
+        </button>
+
+        <button type="button" class="target-card" data-target-id="t3" aria-pressed="false">
+          <div class="target-top">
+            <span class="target-num">TARGET 03</span>
+            <span class="target-status">Berjalan</span>
+          </div>
+          <h3 class="target-title">Interaksi JavaScript</h3>
+          <p class="target-desc">Menghubungkan tombol, status dinamis, dan LocalStorage tanpa pesan error di Console
+            DevTools.</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- Kontak & Tautan Portal -->
+    <footer id="kontak" class="site-footer">
+      <div>
+        <strong>SJ01_Hacker_An Nisaa</strong> &middot; Web Development Fundamentals
+      </div>
+      <div class="footer-links">
+        <a href="pages/login.html">
+          <i data-lucide="log-in" class="icon-14"></i>
+          <span>Login Portal</span>
+        </a>
+        <a href="pages/register.html">
+          <i data-lucide="user-plus" class="icon-14"></i>
+          <span>Register</span>
+        </a>
+        <a href="pages/dashboard.html">
+          <i data-lucide="layout-dashboard" class="icon-14"></i>
+          <span>Dashboard</span>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Plugin JS Modern (selaras dengan assets/js/app.js) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>

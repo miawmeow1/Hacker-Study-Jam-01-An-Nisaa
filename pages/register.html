@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar — SJ01_Hacker_An Nisaa</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.css" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body data-page="register">
+  <div class="google-bar" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <main class="auth-wrapper">
+    <section class="auth-card" aria-labelledby="registerTitle">
+      <div class="brand-header">
+        <div class="brand-mark">
+          <i data-lucide="user-plus" class="icon-18"></i>
+        </div>
+        <div>
+          <div class="brand-name">SJ01_Hacker_An Nisaa</div>
+          <div class="brand-sub">Registrasi Anggota</div>
+        </div>
+      </div>
+
+      <h1 id="registerTitle" class="auth-title">Buat Akun Baru</h1>
+      <p class="auth-desc">Data disimpan secara lokal di browser Anda.</p>
+
+      <form id="registerForm" autocomplete="on">
+        <div class="form-group">
+          <label for="name" class="form-label">Nama Lengkap</label>
+          <div class="input-wrap">
+            <span class="input-icon"><i data-lucide="user" class="icon-16"></i></span>
+            <input id="name" type="text" class="form-input" placeholder="An Nisaa" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email" class="form-label">Email</label>
+          <div class="input-wrap">
+            <span class="input-icon"><i data-lucide="mail" class="icon-16"></i></span>
+            <input id="email" type="email" class="form-input" placeholder="nama@domain.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="password" class="form-label">Kata Sandi</label>
+          <div class="input-wrap">
+            <span class="input-icon"><i data-lucide="lock" class="icon-16"></i></span>
+            <input id="password" type="password" class="form-input" placeholder="Minimal 6 karakter" minlength="6" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+          <span>Daftar Sekarang</span>
+          <i data-lucide="check" class="icon-16"></i>
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        <span>Sudah memiliki akun?</span>
+        <a href="login.html">Masuk di sini</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/notyf@3/notyf.min.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
