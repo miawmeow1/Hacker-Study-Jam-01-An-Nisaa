@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8f0fe"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="120" cy="120" r="118" fill="url(#bgGrad)"/>
+  <!-- Subtle decorative code dots -->
+  <circle cx="48" cy="64" r="6" fill="#4285F4" opacity="0.35"/>
+  <circle cx="196" cy="70" r="5" fill="#EA4335" opacity="0.35"/>
+  <circle cx="188" cy="176" r="6" fill="#34A853" opacity="0.35"/>
+  <circle cx="52" cy="172" r="5" fill="#FBBC04" opacity="0.45"/>
+
+  <!-- Shoulders / Hoodie -->
+  <path d="M44 218 C48 168 78 148 120 148 C162 148 192 168 196 218 Z" fill="#1a73e8"/>
+  <path d="M96 150 L120 176 L144 150" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Neck & Head -->
+  <rect x="106" y="122" width="28" height="30" rx="12" fill="#f5c6a5"/>
+  <circle cx="120" cy="96" r="40" fill="#fbd3b6"/>
+  <!-- Hair -->
+  <path d="M80 94 C80 62 98 50 120 50 C144 50 160 64 160 94 C154 78 142 70 120 70 C98 70 86 78 80 94 Z" fill="#1e293b"/>
+  <!-- Eyes & Smile -->
+  <circle cx="106" cy="96" r="4" fill="#0f172a"/>
+  <circle cx="134" cy="96" r="4" fill="#0f172a"/>
+  <path d="M107 112 Q120 122 133 112" fill="none" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- GDGoC mini badge on hoodie -->
+  <rect x="94" y="182" width="52" height="22" rx="11" fill="#ffffff"/>
+  <text x="120" y="197" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1a73e8">&lt;GDG/&gt;</text>
+</svg>

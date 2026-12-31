@@ -1,0 +1,128 @@
+/* ============================================================
+   STARTER KIT TUGAS STUDY JAM 1 - STYLE.CSS
+   Silakan ubah warna, huruf, spasi, dan tata letak sesuai gayamu!
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background-color: #f4f7fc;
+    color: #0f172a;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 760px;
+}
+
+/* Kartu Profil (Mobile-first: tersusun vertikal di layar HP) */
+.kartu {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    text-align: center;
+}
+
+.foto-profil {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #4285f4;
+    flex-shrink: 0;
+}
+
+#judul {
+    font-size: 26px;
+    color: #1a73e8;
+    margin-bottom: 4px;
+}
+
+.peran {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+.deskripsi {
+    font-size: 14.5px;
+    color: #334155;
+    margin-bottom: 16px;
+}
+
+.daftar-skill {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.daftar-skill li {
+    background-color: #eef4ff;
+    color: #1a73e8;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+
+.aksi {
+    margin-bottom: 12px;
+}
+
+.btn-utama {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #fbbc04;
+    color: #0f172a;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-utama:hover {
+    background-color: #eab308;
+    transform: translateY(-2px);
+}
+
+.pesan {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #15803d;
+}
+
+/* Tampilan Tablet & Laptop (lebar layar minimal 768px) */
+@media (min-width: 768px) {
+    .kartu {
+        flex-direction: row;
+        text-align: left;
+        padding: 34px;
+    }
+
+    .daftar-skill {
+        justify-content: flex-start;
+    }
+}
